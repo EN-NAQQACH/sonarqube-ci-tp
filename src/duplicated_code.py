@@ -1,10 +1,10 @@
-def summarize_sales(sales):
+def summarize_sales(values):
     result = {}
-    result["count"] = len(sales)
-    result["total"] = sum(sales)
+    result["count"] = len(values)
+    result["total"] = sum(values)
     result["average"] = result["total"] / max(1, result["count"])
-    result["minimum"] = min(sales) if sales else 0
-    result["maximum"] = max(sales) if sales else 0
+    result["minimum"] = min(values) if values else 0
+    result["maximum"] = max(values) if values else 0
     result["range"] = result["maximum"] - result["minimum"]
     result["label"] = "ventes"
     result["currency"] = "MAD"
@@ -14,13 +14,13 @@ def summarize_sales(sales):
     return result
 
 
-def summarize_purchases(purchases):
+def summarize_purchases(values):
     result = {}
-    result["count"] = len(purchases)
-    result["total"] = sum(purchases)
+    result["count"] = len(values)
+    result["total"] = sum(values)
     result["average"] = result["total"] / max(1, result["count"])
-    result["minimum"] = min(purchases) if purchases else 0
-    result["maximum"] = max(purchases) if purchases else 0
+    result["minimum"] = min(values) if values else 0
+    result["maximum"] = max(values) if values else 0
     result["range"] = result["maximum"] - result["minimum"]
     result["label"] = "achats"
     result["currency"] = "MAD"
